@@ -1,0 +1,3 @@
+quijote;cervantes;1234567890;700
+colmena;cela;9876543210;500
+lazarillo;nose;5465465462;600
